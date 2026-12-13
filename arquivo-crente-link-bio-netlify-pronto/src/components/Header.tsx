@@ -33,10 +33,10 @@ export const Header: React.FC<HeaderProps> = ({ onShowToast }) => {
   };
 
   return (
-    <header className="flex flex-col items-center text-center pt-8 pb-6 px-4">
+    <header className="flex flex-col items-center text-center pt-5 pb-4 sm:pt-8 sm:pb-6 px-4">
       {/* Avatar Oficial */}
-      <div className="relative mb-5">
-        <div className="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-2 border-[#C89B2C] shadow-[0_0_28px_rgba(240,165,0,0.30)] bg-black">
+      <div className="relative mb-4 sm:mb-5">
+        <div className="w-24 h-24 sm:w-32 sm:h-32 rounded-full overflow-hidden border-2 border-[#C89B2C] shadow-[0_0_28px_rgba(240,165,0,0.30)] bg-black">
           <img
             src="https://drive.google.com/thumbnail?id=1TL7JlwZ4AsrIq-dv4ReA-wptIuOGtiYN&sz=w1000"
             alt="Arquivo Crente"
@@ -60,7 +60,7 @@ export const Header: React.FC<HeaderProps> = ({ onShowToast }) => {
       </h1>
 
       {/* Descrição */}
-      <p className="text-sm sm:text-base text-[#A7A7A7] max-w-lg leading-relaxed font-normal mb-5">
+      <p className="text-sm sm:text-base text-[#C9C4B8] max-w-lg leading-relaxed font-normal mb-5">
         {APP_CONFIG.header.descricao}
       </p>
 
@@ -68,7 +68,7 @@ export const Header: React.FC<HeaderProps> = ({ onShowToast }) => {
       <button
         onClick={handleShare}
         type="button"
-        className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#101114] hover:bg-[#181a20] border border-[#C89B2C]/30 text-[#A7A7A7] hover:text-[#F5F2E8] text-xs font-medium transition-all duration-200 active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#C89B2C]/50 cursor-pointer"
+        className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#101114] hover:bg-[#181a20] border border-[#C89B2C]/30 text-[#C9C4B8] hover:text-[#F5F2E8] text-xs font-medium transition-all duration-200 active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#C89B2C]/50 cursor-pointer"
         aria-label="Compartilhar página"
       >
         <Share2 className="w-3.5 h-3.5 text-[#C89B2C]" />
