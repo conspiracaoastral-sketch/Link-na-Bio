@@ -1,74 +1,58 @@
 import React from 'react';
-import { BookOpen, ExternalLink } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 import { APP_CONFIG } from '../data/config';
+
+const coverTransforms = [
+  '-rotate-[7deg] translate-y-2',
+  '-rotate-[3.5deg] translate-y-1',
+  'rotate-0 -translate-y-1',
+  'rotate-[3.5deg] translate-y-1',
+  'rotate-[7deg] translate-y-2',
+];
 
 export const ProductsSection: React.FC = () => {
   return (
-    <section className="px-4 my-8">
-      {/* Section Header */}
-      <div className="text-center mb-6">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#101114] border border-[#C89B2C]/30 text-[#C89B2C] text-[11px] font-semibold tracking-widest uppercase mb-2">
+    <section className="px-4 my-5 sm:my-8">
+      <div className="p-5 sm:p-8 rounded-2xl bg-[#101114] border border-[#C89B2C]/50 hover:border-[#C89B2C]/70 shadow-[0_18px_45px_rgba(0,0,0,0.45)] transition-all duration-300 text-center overflow-hidden">
+        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0A101A] border border-[#C89B2C]/30 text-[#E3C36A] text-[11px] font-semibold tracking-widest uppercase mb-5">
           <BookOpen className="w-3.5 h-3.5" />
-          <span>PRODUTOS DIGITAIS</span>
+          <span>BIBLIOTECA DIGITAL</span>
         </div>
-        <h2 className="text-xl sm:text-2xl font-bold text-[#F5F2E8] font-serif-title uppercase tracking-tight mb-2">
-          BIBLIOTECA ARQUIVO CRENTE
+        <div
+          className="flex items-end justify-center mb-6 pt-1"
+          role="group"
+          aria-label="Capas dos cinco ebooks da Biblioteca Digital Arquivo Crente"
+        >
+          {APP_CONFIG.products.map((product, index) => (
+            <img
+              key={product.id}
+              src={product.coverImage}
+              alt={`Capa do ebook ${product.title}`}
+              loading="lazy"
+              referrerPolicy="no-referrer"
+              className={`relative w-[62px] sm:w-24 aspect-[3/4] object-cover rounded-md border border-[#C89B2C]/40 bg-[#0A101A] shadow-[0_14px_30px_rgba(0,0,0,0.55)] transition-transform duration-300 hover:-translate-y-2 hover:rotate-0 hover:z-20 ${index > 0 ? '-ml-2.5 sm:-ml-5' : ''} ${coverTransforms[index] ?? ''}`}
+              style={{ zIndex: index === 2 ? 10 : 5 - Math.abs(2 - index) }}
+            />
+          ))}
+        </div>
+        <h2 className="text-[22px] leading-tight sm:text-2xl font-bold text-[#F5F2E8] font-serif-title uppercase tracking-tight mb-3">
+          Biblioteca Digital Arquivo Crente
         </h2>
-        <p className="text-xs sm:text-sm text-[#A7A7A7] max-w-md mx-auto leading-relaxed">
-          Recursos digitais para fortalecer sua fé, sua família e seu ensino da Palavra.
+        <p className="text-[13px] sm:text-sm text-[#C9C4B8] max-w-md mx-auto leading-relaxed mb-4">
+          5 ebooks para fortalecer sua fé, sua família e seu ensino da Palavra — Salmos em mapas visuais, devocional em família, preparação espiritual, EBD e jogo bíblico em um só acesso.
         </p>
-      </div>
-
-      {/* Products List */}
-      <div className="flex flex-col gap-5">
-        {APP_CONFIG.products.map((product) => (
-          <div
-            key={product.id}
-            className="p-5 rounded-2xl bg-[#101114] border border-[#C89B2C]/25 hover:border-[#C89B2C]/50 shadow-xl transition-all duration-300 flex flex-col sm:flex-row gap-5 items-stretch"
-          >
-            {/* Product Cover Image Container */}
-            <div className="w-full sm:w-36 aspect-[3/4] rounded-xl bg-[#0A101A] border border-[#C89B2C]/30 flex items-center justify-center p-1.5 shrink-0 relative overflow-hidden shadow-md">
-              {product.coverImage ? (
-                <img
-                  src={product.coverImage}
-                  alt={product.title}
-                  className="w-full h-full object-contain object-center rounded-lg"
-                  loading="lazy"
-                />
-              ) : (
-                <div className="flex flex-col items-center justify-center text-center p-2">
-                  <BookOpen className="w-6 h-6 text-[#C89B2C] mb-1" />
-                  <span className="text-[10px] font-bold text-[#C89B2C] font-serif-title uppercase">
-                    {product.title}
-                  </span>
-                </div>
-              )}
-            </div>
-
-            {/* Product Info */}
-            <div className="flex-1 flex flex-col justify-between">
-              <div>
-                <h3 className="text-base sm:text-lg font-bold text-[#F5F2E8] mb-2 font-serif-title leading-snug">
-                  {product.title}
-                </h3>
-                <p className="text-xs sm:text-sm text-[#A7A7A7] leading-relaxed mb-4">
-                  {product.description}
-                </p>
-              </div>
-
-              {/* Action Button */}
-              <a
-                href={product.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full py-3 px-4 rounded-xl bg-[#0A101A] hover:bg-[#151f30] border border-[#C89B2C]/60 text-[#F5F2E8] hover:text-[#F0A500] font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-all duration-200 active:scale-98"
-              >
-                <span>{product.buttonText}</span>
-                <ExternalLink className="w-3.5 h-3.5 text-[#C89B2C]" />
-              </a>
-            </div>
-          </div>
-        ))}
+        <p className="text-[15px] sm:text-base text-[#F5F2E8] mb-5">
+          Coleção completa por <span className="font-bold text-[#E3C36A]">R$ 47</span> (de R$ 89,50 separados)
+        </p>
+        <a
+          href="/biblioteca"
+          className="inline-flex w-full sm:w-auto items-center justify-center gap-2 py-3.5 px-7 rounded-xl bg-[#C89B2C] hover:bg-[#DFB53E] text-[#0A101A] font-extrabold text-[15px] sm:text-base tracking-wide shadow-lg shadow-[#C89B2C]/15 active:scale-[0.99] transition-all duration-200"
+        >
+          Conhecer a Biblioteca Digital →
+        </a>
+        <p className="mt-3 text-[11px] sm:text-xs text-[#B8B2A4]">
+          Acesso imediato • Pix, cartão ou boleto • Garantia de 7 dias
+        </p>
       </div>
     </section>
   );
