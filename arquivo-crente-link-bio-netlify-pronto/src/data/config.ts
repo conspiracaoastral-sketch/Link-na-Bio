@@ -8,9 +8,9 @@ export const APP_CONFIG = {
     shareButtonText: 'Compartilhar página',
   },
   metrics: [
-    { value: '5,9 MIL+', label: 'INSCRITOS' },
-    { value: '200+', label: 'VÍDEOS' },
-    { value: '5', label: 'PRODUTOS' },
+    { value: '7,7 MIL+', label: 'INSCRITOS' },
+    { value: '240+', label: 'VÍDEOS' },
+    { value: '3,1 MILHÕES+', label: 'VISUALIZAÇÕES' },
   ],
   links: {
     youtubeVideos: 'https://www.youtube.com/@arquivocrente/videos',
