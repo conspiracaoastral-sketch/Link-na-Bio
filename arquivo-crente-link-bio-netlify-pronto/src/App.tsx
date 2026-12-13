@@ -39,7 +39,6 @@ export default function App() {
       .finally(() => {
         if (isMounted) setIsLoadingYoutube(false);
       });
-
     return () => {
       isMounted = false;
     };
@@ -55,12 +54,15 @@ export default function App() {
   return (
     <div className="w-full min-h-screen bg-[#050505] text-[#F5F2E8] flex flex-col items-center justify-start overflow-x-hidden selection:bg-[#C89B2C]/30 selection:text-[#F5F2E8]">
       {/* Centered Column Container (Width bounded between 600px - 680px) */}
-      <main className="w-full max-w-[640px] px-0 sm:px-2 py-4 flex flex-col">
+      <main className="w-full max-w-[640px] px-0 sm:px-2 py-2 sm:py-4 flex flex-col">
         {/* Header */}
         <Header onShowToast={showToast} />
 
         {/* Metrics */}
         <Metrics metrics={youtubeData?.metrics} isLoading={isLoadingYoutube} />
+
+        {/* Biblioteca Digital (destaque principal) */}
+        <ProductsSection />
 
         {/* Main Actions */}
         <MainActions
@@ -82,9 +84,6 @@ export default function App() {
 
         {/* Free Archive Card */}
         <FreeArchiveCard />
-
-        {/* Products Section */}
-        <ProductsSection />
 
         {/* Support Card */}
         <SupportCard onOpenModal={() => setIsSupportModalOpen(true)} />
