@@ -21,7 +21,7 @@ export const ProductsSection: React.FC = () => {
         <div
           className="flex items-end justify-center mb-6 pt-1"
           role="group"
-          aria-label="Capas dos cinco ebooks da Biblioteca Digital Arquivo Crente"
+          aria-label="Capas dos cinco materiais da Biblioteca Digital Arquivo Crente"
         >
           {APP_CONFIG.products.map((product, index) => (
             <img
@@ -39,13 +39,13 @@ export const ProductsSection: React.FC = () => {
           Biblioteca Digital Arquivo Crente
         </h2>
         <p className="text-[13px] sm:text-sm text-[#C9C4B8] max-w-md mx-auto leading-relaxed mb-4">
-          5 ebooks para fortalecer sua fé, sua família e seu ensino da Palavra — Salmos em mapas visuais, devocional em família, preparação espiritual, EBD e jogo bíblico em um só acesso.
+          5 materiais para fortalecer sua fé, sua família e seu ensino da Palavra — Salmos em mapas visuais, devocional em família, preparação espiritual, EBD e o jogo de cartas Trunfo Bíblico em um só acesso. De R$ 89,50 por R$ 47.
         </p>
         <p className="text-[15px] sm:text-base text-[#F5F2E8] mb-5">
           Coleção completa por <span className="font-bold text-[#E3C36A]">R$ 47</span> (de R$ 89,50 separados)
         </p>
         <a
-          href="/biblioteca"
+          href="/biblioteca?utm_source=site&utm_medium=home&utm_campaign=biblioteca"
           className="inline-flex w-full sm:w-auto items-center justify-center gap-2 py-3.5 px-7 rounded-xl bg-[#C89B2C] hover:bg-[#DFB53E] text-[#0A101A] font-extrabold text-[15px] sm:text-base tracking-wide shadow-lg shadow-[#C89B2C]/15 active:scale-[0.99] transition-all duration-200"
         >
           Conhecer a Biblioteca Digital →
