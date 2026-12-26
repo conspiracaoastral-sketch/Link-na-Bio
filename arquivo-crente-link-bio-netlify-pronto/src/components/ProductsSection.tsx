@@ -21,7 +21,7 @@ export const ProductsSection: React.FC = () => {
         <div
           className="flex items-end justify-center mb-6 pt-1"
           role="group"
-          aria-label="Capas dos cinco materiais da Biblioteca Digital Arquivo Crente"
+          aria-label="Capas dos cinco produtos da Biblioteca Digital Arquivo Crente"
         >
           {APP_CONFIG.products.map((product, index) => (
             <img
@@ -39,7 +39,7 @@ export const ProductsSection: React.FC = () => {
           Biblioteca Digital Arquivo Crente
         </h2>
         <p className="text-[13px] sm:text-sm text-[#C9C4B8] max-w-md mx-auto leading-relaxed mb-4">
-          5 materiais para fortalecer sua fé, sua família e seu ensino da Palavra — Salmos em mapas visuais, devocional em família, preparação espiritual, EBD e o jogo de cartas Trunfo Bíblico em um só acesso. De R$ 89,50 por R$ 47.
+          5 produtos para fortalecer sua fé, sua família e seu ensino da Palavra — Salmos em mapas visuais, devocional em família, preparação espiritual, EBD e o jogo de cartas Trunfo Bíblico em um só acesso. De R$ 89,50 por R$ 47.
         </p>
         <p className="text-[15px] sm:text-base text-[#F5F2E8] mb-5">
           Coleção completa por <span className="font-bold text-[#E3C36A]">R$ 47</span> (de R$ 89,50 separados)
