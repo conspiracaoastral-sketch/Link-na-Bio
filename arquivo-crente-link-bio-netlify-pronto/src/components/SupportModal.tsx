@@ -57,7 +57,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
         {/* Modal Header */}
         <div className="flex items-center justify-between px-5 py-4 border-b border-[#C89B2C]/20 bg-[#0A101A]">
           <div className="flex items-center gap-2">
-            <Heart className="w-5 h-5 text-[#F0A500] fill-[#F0A500]/20" />
+            <Heart className="w-5 h-5 text-[#E3BC55] fill-[#E3BC55]/20" />
             <h2 id="modal-title" className="text-base sm:text-lg font-bold font-serif-title uppercase tracking-wide text-[#F5F2E8]">
               Formas de Apoio
             </h2>
@@ -76,8 +76,8 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
         <div className="p-5 sm:p-6 overflow-y-auto space-y-6">
           {/* 1. Membro do Canal */}
           <div className="p-4 sm:p-5 rounded-xl bg-[#0A101A] border border-[#C89B2C]/20 relative">
-            <div className="flex items-center gap-2 text-xs font-bold text-[#F0A500] uppercase tracking-wider mb-2">
-              <Youtube className="w-4 h-4 text-[#F0A500]" />
+            <div className="flex items-center gap-2 text-xs font-bold text-[#E3BC55] uppercase tracking-wider mb-2">
+              <Youtube className="w-4 h-4 text-[#E3BC55]" />
               <span>1. Membro do Canal</span>
             </div>
             <h3 className="text-sm sm:text-base font-bold text-[#F5F2E8] mb-1 font-serif-title">
@@ -90,7 +90,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
               href={APP_CONFIG.links.youtubeJoin}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-2.5 px-4 rounded-lg bg-[#C89B2C] hover:bg-[#F0A500] text-[#050505] font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-all active:scale-98"
+              className="w-full py-2.5 px-4 rounded-lg bg-[#C89B2C] hover:bg-[#E3BC55] text-[#050505] font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-all active:scale-98"
             >
               <span>QUERO SER MEMBRO</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -99,8 +99,8 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
 
           {/* 2. Apoia.se */}
           <div className="p-4 sm:p-5 rounded-xl bg-[#0A101A] border border-[#C89B2C]/20 relative">
-            <div className="flex items-center gap-2 text-xs font-bold text-[#F0A500] uppercase tracking-wider mb-2">
-              <Heart className="w-4 h-4 text-[#F0A500]" />
+            <div className="flex items-center gap-2 text-xs font-bold text-[#E3BC55] uppercase tracking-wider mb-2">
+              <Heart className="w-4 h-4 text-[#E3BC55]" />
               <span>2. Apoia.se</span>
             </div>
             <h3 className="text-sm sm:text-base font-bold text-[#F5F2E8] mb-1 font-serif-title">
@@ -113,7 +113,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
               href={APP_CONFIG.links.apoiase}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-2.5 px-4 rounded-lg bg-[#8E691A] hover:bg-[#A3791E] text-[#F5F2E8] font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 border border-[#C89B2C]/40 transition-all active:scale-98"
+              className="w-full py-2.5 px-4 rounded-lg bg-[#75530F] hover:bg-[#664809] text-[#F5F2E8] font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 border border-[#C89B2C]/40 transition-all active:scale-98"
             >
               <span>APOIAR PELO APOIA.SE</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -122,8 +122,8 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
 
           {/* 3. Pix */}
           <div className="p-4 sm:p-5 rounded-xl bg-[#0A101A] border border-[#C89B2C]/30 relative">
-            <div className="flex items-center gap-2 text-xs font-bold text-[#F0A500] uppercase tracking-wider mb-2">
-              <QrCode className="w-4 h-4 text-[#F0A500]" />
+            <div className="flex items-center gap-2 text-xs font-bold text-[#E3BC55] uppercase tracking-wider mb-2">
+              <QrCode className="w-4 h-4 text-[#E3BC55]" />
               <span>3. Contribuição direta por Pix</span>
             </div>
             <h3 className="text-sm sm:text-base font-bold text-[#F5F2E8] mb-3 font-serif-title">
@@ -149,7 +149,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
               </div>
               <div className="flex justify-between items-center pb-1.5 border-b border-[#C89B2C]/10">
                 <span className="text-[#A7A7A7]">Chave Pix:</span>
-                <span className="font-mono font-semibold text-[#F0A500] select-all">{APP_CONFIG.pix.chave}</span>
+                <span className="font-mono font-semibold text-[#E3BC55] select-all">{APP_CONFIG.pix.chave}</span>
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-[#A7A7A7]">Favorecido:</span>
@@ -161,7 +161,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
             <button
               onClick={handleCopyPix}
               type="button"
-              className="w-full py-2.5 px-4 rounded-lg bg-[#C89B2C] hover:bg-[#F0A500] text-[#050505] font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-all active:scale-98 cursor-pointer mb-3"
+              className="w-full py-2.5 px-4 rounded-lg bg-[#C89B2C] hover:bg-[#E3BC55] text-[#050505] font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-all active:scale-98 cursor-pointer mb-3"
             >
               {copiedPix ? (
                 <>
@@ -178,7 +178,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ isOpen, onClose, onS
 
             {/* Safety Disclaimer */}
             <div className="flex items-start gap-2 text-[11px] text-[#A7A7A7] bg-[#101114]/80 p-2.5 rounded-lg border border-[#C89B2C]/10">
-              <ShieldAlert className="w-4 h-4 text-[#F0A500] shrink-0 mt-0.5" />
+              <ShieldAlert className="w-4 h-4 text-[#E3BC55] shrink-0 mt-0.5" />
               <span>{APP_CONFIG.pix.disclaimer}</span>
             </div>
           </div>

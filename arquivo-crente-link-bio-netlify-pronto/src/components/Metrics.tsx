@@ -25,7 +25,7 @@ export const Metrics: React.FC<MetricsProps> = ({ metrics, isLoading }) => {
             }`}
           >
             <span
-              className={`text-base sm:text-xl md:text-2xl font-bold text-[#F0A500] font-serif-title tracking-tight transition-opacity ${
+              className={`text-base sm:text-xl md:text-2xl font-bold text-[#E3BC55] font-serif-title tracking-tight transition-opacity ${
                 isLoading ? 'opacity-70' : ''
               }`}
             >

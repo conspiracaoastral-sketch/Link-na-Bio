@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
           href={APP_CONFIG.links.youtubeChannel}
           target="_blank"
           rel="noopener noreferrer"
-          className="p-2.5 rounded-full bg-[#101114] border border-[#C89B2C]/30 text-[#A7A7A7] hover:text-[#F0A500] hover:border-[#C89B2C] transition-all hover:scale-110 active:scale-95"
+          className="p-2.5 rounded-full bg-[#101114] border border-[#C89B2C]/30 text-[#A7A7A7] hover:text-[#E3BC55] hover:border-[#C89B2C] transition-all hover:scale-110 active:scale-95"
           aria-label="Canal no YouTube"
           title="YouTube"
         >
@@ -31,7 +31,7 @@ export const Footer: React.FC = () => {
           href={APP_CONFIG.links.apoiase}
           target="_blank"
           rel="noopener noreferrer"
-          className="p-2.5 rounded-full bg-[#101114] border border-[#C89B2C]/30 text-[#A7A7A7] hover:text-[#F0A500] hover:border-[#C89B2C] transition-all hover:scale-110 active:scale-95"
+          className="p-2.5 rounded-full bg-[#101114] border border-[#C89B2C]/30 text-[#A7A7A7] hover:text-[#E3BC55] hover:border-[#C89B2C] transition-all hover:scale-110 active:scale-95"
           aria-label="Apoia.se"
           title="Apoia.se"
         >
@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
           href={APP_CONFIG.links.googleDrive}
           target="_blank"
           rel="noopener noreferrer"
-          className="p-2.5 rounded-full bg-[#101114] border border-[#C89B2C]/30 text-[#A7A7A7] hover:text-[#F0A500] hover:border-[#C89B2C] transition-all hover:scale-110 active:scale-95"
+          className="p-2.5 rounded-full bg-[#101114] border border-[#C89B2C]/30 text-[#A7A7A7] hover:text-[#E3BC55] hover:border-[#C89B2C] transition-all hover:scale-110 active:scale-95"
           aria-label="Pasta de Materiais no Google Drive"
           title="Google Drive"
         >

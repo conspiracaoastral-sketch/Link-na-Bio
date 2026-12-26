@@ -10,8 +10,8 @@ export const SupportCard: React.FC<SupportCardProps> = ({ onOpenModal }) => {
     <section className="px-4 my-8">
       <div className="p-6 sm:p-7 rounded-2xl bg-gradient-to-b from-[#101114] to-[#0A101A] border border-[#C89B2C]/40 shadow-2xl text-center relative overflow-hidden">
         {/* Top Icon */}
-        <div className="w-12 h-12 mx-auto rounded-full bg-[#C89B2C]/15 border border-[#C89B2C] flex items-center justify-center text-[#F0A500] mb-3 shadow-lg">
-          <Heart className="w-6 h-6 fill-[#F0A500]/20" />
+        <div className="w-12 h-12 mx-auto rounded-full bg-[#C89B2C]/15 border border-[#C89B2C] flex items-center justify-center text-[#E3BC55] mb-3 shadow-lg">
+          <Heart className="w-6 h-6 fill-[#E3BC55]/20" />
         </div>
 
         {/* Title */}
@@ -28,9 +28,9 @@ export const SupportCard: React.FC<SupportCardProps> = ({ onOpenModal }) => {
         <button
           onClick={onOpenModal}
           type="button"
-          className="w-full py-3.5 px-6 rounded-xl bg-[#8E691A] hover:bg-[#A3791E] text-[#F5F2E8] font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center justify-center gap-2 border border-[#C89B2C]/50 shadow-[0_4px_18px_rgba(142,105,26,0.3)] transition-all duration-200 cursor-pointer active:scale-98"
+          className="w-full py-3.5 px-6 rounded-xl bg-[#75530F] hover:bg-[#664809] text-[#F5F2E8] font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center justify-center gap-2 border border-[#C89B2C]/50 shadow-[0_4px_18px_rgba(142,105,26,0.3)] transition-all duration-200 cursor-pointer active:scale-98"
         >
-          <ShieldCheck className="w-4 h-4 text-[#F0A500]" />
+          <ShieldCheck className="w-4 h-4 text-[#E3BC55]" />
           <span>VER FORMAS DE APOIO</span>
         </button>
       </div>
