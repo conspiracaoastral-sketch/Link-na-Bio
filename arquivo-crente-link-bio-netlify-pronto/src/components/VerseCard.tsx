@@ -46,7 +46,7 @@ export const VerseCard: React.FC<VerseCardProps> = ({ onShowToast }) => {
           <p className="text-base sm:text-lg font-serif italic text-[#F5F2E8] leading-relaxed">
             "{dailyMeditation.verse}"
           </p>
-          <span className="inline-block text-xs font-bold text-[#F0A500] uppercase tracking-wider mt-2">
+          <span className="inline-block text-xs font-bold text-[#E3BC55] uppercase tracking-wider mt-2">
             {dailyMeditation.reference}
           </span>
         </div>
@@ -64,7 +64,7 @@ export const VerseCard: React.FC<VerseCardProps> = ({ onShowToast }) => {
         <button
           onClick={handleCopy}
           type="button"
-          className="w-full py-2.5 px-4 rounded-lg bg-[#0A101A] hover:bg-[#101826] border border-[#C89B2C]/40 text-[#C89B2C] hover:text-[#F0A500] text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-2 transition-all duration-200 cursor-pointer active:scale-98"
+          className="w-full py-2.5 px-4 rounded-lg bg-[#0A101A] hover:bg-[#101826] border border-[#C89B2C]/40 text-[#C89B2C] hover:text-[#E3BC55] text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-2 transition-all duration-200 cursor-pointer active:scale-98"
         >
           <Copy className="w-3.5 h-3.5" />
           <span>COPIAR MEDITAÇÃO</span>

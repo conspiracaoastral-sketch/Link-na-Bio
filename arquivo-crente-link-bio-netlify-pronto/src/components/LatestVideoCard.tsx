@@ -56,8 +56,8 @@ export const LatestVideoCard: React.FC<LatestVideoCardProps> = ({ latestVideo, i
               {/* Subtle gold line accent */}
               <div className="absolute inset-0 border border-[#C89B2C]/10 rounded-xl pointer-events-none" />
               
-              <div className="w-12 h-12 rounded-full bg-[#C89B2C]/20 border border-[#C89B2C] flex items-center justify-center text-[#F0A500] mb-2 shadow-lg transition-transform duration-300 group-hover:scale-110">
-                <Play className="w-5 h-5 ml-0.5 fill-[#F0A500]" />
+              <div className="w-12 h-12 rounded-full bg-[#C89B2C]/20 border border-[#C89B2C] flex items-center justify-center text-[#E3BC55] mb-2 shadow-lg transition-transform duration-300 group-hover:scale-110">
+                <Play className="w-5 h-5 ml-0.5 fill-[#E3BC55]" />
               </div>
               <span className="text-xs font-bold tracking-widest text-[#C89B2C] uppercase font-serif-title">
                 ÚLTIMO VÍDEO
@@ -91,7 +91,7 @@ export const LatestVideoCard: React.FC<LatestVideoCardProps> = ({ latestVideo, i
           href={videoUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full py-3.5 px-5 rounded-xl bg-[#C89B2C] hover:bg-[#F0A500] text-[#050505] font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center justify-center gap-2.5 shadow-[0_4px_18px_rgba(200,155,44,0.3)] transition-all duration-200 active:scale-98"
+          className="w-full py-3.5 px-5 rounded-xl bg-[#C89B2C] hover:bg-[#E3BC55] text-[#050505] font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center justify-center gap-2.5 shadow-[0_4px_18px_rgba(200,155,44,0.3)] transition-all duration-200 active:scale-98"
         >
           <Play className="w-4 h-4 fill-[#050505]" />
           <span>ASSISTIR AGORA</span>

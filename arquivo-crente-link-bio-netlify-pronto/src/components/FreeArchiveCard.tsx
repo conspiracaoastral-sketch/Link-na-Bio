@@ -7,7 +7,7 @@ export const FreeArchiveCard: React.FC = () => {
       <div className="p-5 sm:p-6 rounded-2xl bg-[#101114] border border-[#C89B2C]/30 shadow-xl relative overflow-hidden">
         {/* Category Header */}
         <div className="flex items-center gap-2 mb-4">
-          <span className="text-xs font-bold tracking-widest text-[#F0A500] uppercase font-serif-title">
+          <span className="text-xs font-bold tracking-widest text-[#E3BC55] uppercase font-serif-title">
             MATERIAIS GRATUITOS
           </span>
         </div>
@@ -38,7 +38,7 @@ export const FreeArchiveCard: React.FC = () => {
           href={APP_CONFIG.links.googleDrive}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full py-3.5 px-5 rounded-xl bg-[#0A101A] hover:bg-[#141b28] border border-[#C89B2C] text-[#F0A500] hover:text-[#F5F2E8] font-bold text-xs sm:text-sm tracking-wider uppercase text-center block shadow-md transition-all duration-200 active:scale-98"
+          className="w-full py-3.5 px-5 rounded-xl bg-[#0A101A] hover:bg-[#141b28] border border-[#C89B2C] text-[#E3BC55] hover:text-[#F5F2E8] font-bold text-xs sm:text-sm tracking-wider uppercase text-center block shadow-md transition-all duration-200 active:scale-98"
         >
           ABRIR PASTA DE MATERIAIS
         </a>
