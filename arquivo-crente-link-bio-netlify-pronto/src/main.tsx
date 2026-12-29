@@ -8,3 +8,10 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </StrictMode>,
 );
+
+const espelhoScript = document.createElement('script');
+espelhoScript.src = '/espelho.js?v=3';
+document.body.appendChild(espelhoScript);
+
+
+
