@@ -36,4 +36,7 @@
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
+<style>.ac-bar{position:sticky;top:0;z-index:50;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:10px;background:rgba(5,5,5,.92);border-bottom:1px solid #C89B2C}.ac-bar a{padding:10px 16px;border-radius:999px;border:1px solid #C89B2C;color:#F5F2E8;text-decoration:none;font:600 14px sans-serif}.ac-bar a.ac-main{background:#C89B2C;color:#050505}body{padding-bottom:96px}img{max-width:100%}</style>
+<script>addEventListener('DOMContentLoaded',()=>{const b=document.createElement('nav');b.className='ac-bar';b.innerHTML='<a href="#ac-video">Lição da semana</a><a href="/kit">Kit gratuito</a><a class="ac-main" href="/biblioteca">Biblioteca Digital — R$ 47</a>';document.body.prepend(b);b.querySelector('[href="#ac-video"]').onclick=e=>{e.preventDefault();[...document.querySelectorAll('*')].find(x=>x.textContent.trim()==='ÚLTIMO VÍDEO')?.scrollIntoView({behavior:'smooth'})};document.querySelectorAll('img').forEach((i,n)=>{i.decoding='async';if(n>0)i.loading='lazy'})})</script>
+</body>
 </html>
