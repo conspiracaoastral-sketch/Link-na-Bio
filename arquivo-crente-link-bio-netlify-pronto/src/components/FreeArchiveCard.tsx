@@ -15,10 +15,10 @@ export const FreeArchiveCard: React.FC = () => {
         {/* Content Layout */}
         <div className="flex flex-col sm:flex-row items-start gap-4 mb-5">
           {/* Google Drive Official Icon Container */}
-          <div className="w-12 h-12 shrink-0 flex items-center justify-center bg-[#0A101A] border border-[#C89B2C]/30 rounded-xl p-1.5">
+          <div className="w-16 h-16 sm:w-20 sm:h-20 shrink-0 flex items-center justify-center bg-[#0A101A] border border-[#C89B2C]/30 rounded-xl p-2.5">
             <img
-              src="https://drive.google.com/thumbnail?id=1e7c4XuXLrRWMvwkVN6lr0OV0FQgEGdeS&sz=w1000"
-              alt="Google Drive"
+              src="/google-drive.svg"
+              alt="Drive"
               className="max-w-full max-h-full w-auto h-auto object-contain object-center"
             />
           </div>
