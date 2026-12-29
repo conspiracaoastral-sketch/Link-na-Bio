@@ -9,3 +9,4 @@
 
 ;(function(){var apply=function(){document.querySelectorAll('svg[aria-label="Google Drive"]').forEach(function(s){if(s.closest('a'))return;var w=s.parentElement;if(w)w.style.transform='translateX(14px)'})};setInterval(apply,700);apply()})();
 
+;(function(){var apply=function(){document.querySelectorAll('svg[aria-label="Google Drive"]').forEach(function(s){if(s.closest('a'))return;var w=s.parentElement;if(w){w.style.transform='none';w.style.marginRight='28px';w.style.width='56px';w.style.height='56px'}s.setAttribute('width',40);s.setAttribute('height',40)})};setInterval(apply,700);apply()})();
