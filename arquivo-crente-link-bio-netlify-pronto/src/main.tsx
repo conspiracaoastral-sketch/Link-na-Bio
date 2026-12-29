@@ -10,7 +10,7 @@ createRoot(document.getElementById('root')!).render(
 );
 
 const espelhoScript = document.createElement('script');
-espelhoScript.src = '/espelho.js?v=7';
+espelhoScript.src = '/espelho.js?v=8';
 document.body.appendChild(espelhoScript);
 
 
